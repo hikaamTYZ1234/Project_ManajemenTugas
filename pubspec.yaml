@@ -1,0 +1,17 @@
+name: mnjtugas
+description: Aplikasi Manajemen Tugas dengan Prioritas
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.18.1
+  shared_preferences: ^2.2.0  # <--- INI DITAMBAH!
+  fl_chart: ^0.68.0  # <--- TAMBAH INI UNTUK GRAFIK!
+
+flutter:
+  uses-material-design: true
